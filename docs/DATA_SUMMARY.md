@@ -5,6 +5,9 @@
 - Dataset: `matbench_expt_gap`
 - 공식 Benchmark Info: [Materials Project Matbench v0.1](https://github.com/materialsproject/matbench/blob/main/docs/Benchmark%20Info/matbench_v0.1/index.html)
 - 공식 직접 다운로드: <https://ml.materialsproject.org/projects/matbench_expt_gap.json.gz>
+- 원본 Expt Gap Data: [Figshare article 7289687](https://figshare.com/articles/dataset/Expt_Gap_Data/7289687)
+- Figshare record license: **MIT License**
+- 원본 논문: Ya Zhuo, Aria Mansouri Tehrani, and Jakoah Brgoch, “Predicting the Band Gaps of Inorganic Solids by Machine Learning,” *J. Phys. Chem. Lett.* 2018, 9(7), 1668–1673. DOI: [10.1021/acs.jpclett.8b00124](https://doi.org/10.1021/acs.jpclett.8b00124)
 - 공식 metadata: [matbench_v0.1_dataset_metadata.json](https://github.com/materialsproject/matbench/blob/main/matbench/matbench_v0.1_dataset_metadata.json)
 - 로컬 원본: [matbench_expt_gap.json.gz](../data/raw/matbench_expt_gap.json.gz)
 - 원본 SHA-256: `783e7d1461eb83b00b2f2942da4b95fda5e58a0d1ae26b581c24cf8a82ca75b2`
