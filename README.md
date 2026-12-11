@@ -55,6 +55,7 @@ python scripts/analyze_full_experiment.py
 python scripts/analyze_statistical_results.py
 python scripts/analyze_acquisition_comparison.py
 python scripts/analyze_materials.py
+python scripts/analyze_failure_cases.py
 ```
 
 The existing submitted results should be treated as immutable evidence. The analysis scripts read existing logs and write separate analysis outputs; they do not rerun BO.
@@ -70,6 +71,8 @@ The existing submitted results should be treated as immutable evidence. The anal
 - Statistical analysis: [results/acquisition_comparison_analysis_30_seed/](results/acquisition_comparison_analysis_30_seed/)
 - Materials analysis: [results/materials_analysis_30_seed/](results/materials_analysis_30_seed/)
 - Presentation figures: [results/figures/](results/figures/)
+- A8 failure analysis: [docs/FAILURE_ANALYSIS.md](docs/FAILURE_ANALYSIS.md) and [results/failure_analysis_30_seed/](results/failure_analysis_30_seed/)
+- B1/B2 reproducibility record: [docs/REPRODUCIBILITY_TEST.md](docs/REPRODUCIBILITY_TEST.md)
 
 ## Key full-experiment results
 
@@ -81,6 +84,12 @@ The existing submitted results should be treated as immutable evidence. The anal
 | Random Search | -0.01833 ± 0.02394 | 14/30 (46.7%) | 12.20 ± 3.20 |
 
 Suitable means an experimental band gap in the inclusive range 1.1–1.7 eV. These results are limited to this dataset, feature representation, GP configuration, and fixed acquisition hyperparameters; they do not establish universal superiority.
+
+## Failure analysis and independent reproducibility
+
+The A8 post-hoc analysis uses existing 30-seed logs to show target failures and best-so-far stagnation. It does not rerun BO. The representative cases are seed 2, where Random Search found 12 suitable materials versus EI's 2, and seed 6, where EI stalled from query 50 through 150 below the exact target. See [docs/FAILURE_ANALYSIS.md](docs/FAILURE_ANALYSIS.md) and the English figures under [results/failure_analysis_30_seed/](results/failure_analysis_30_seed/).
+
+The B1/B2 verification used a separate fresh environment and reproduced the headline means, standard deviations, target attainment rates, suitable-material counts, and all per-seed query logs exactly. GitHub clone authentication was unavailable, so the verification used a separate checkout of local commit `beb0c21`; this limitation is recorded in [docs/REPRODUCIBILITY_TEST.md](docs/REPRODUCIBILITY_TEST.md). The failure-analysis script and outputs were created after that commit and are therefore verified separately from the committed baseline.
 
 ## Limitations and licensing
 

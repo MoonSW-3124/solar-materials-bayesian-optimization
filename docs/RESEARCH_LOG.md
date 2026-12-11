@@ -70,3 +70,7 @@
 ## 현재 상태와 다음 기록 원칙
 
 현재 프로젝트에는 원본 데이터, processed Feature/label, 실행 스크립트, config, short test, seed 0 예비실험, seed 0–29 본실험 결과, paired statistical analysis, PI/UCB acquisition comparison, materials analysis가 있다. 앞으로도 실험 조건·실행 시간·결과·실패와 불리한 결과를 기존 파일을 덮어쓰지 않는 방식으로 문서와 결과 디렉터리에 추가한다.
+
+## A8 실패·탐색 정체 사후 분석
+
+기존 30개 seed × 4개 알고리즘 로그만 사용하여 목표 미도달 seed, best-so-far 정체 구간, seed 2의 Random Search 적합 소재 우위, seed 6의 BO 장기 정체를 분석했다. 정체는 best-so-far가 양의 방향으로 개선되지 않는 연속 query로 정의했다. GP posterior mean/std 전체 배열은 기존 로그에 없어 원인으로 확정하지 않았고, 선택된 acquisition score와 조성 원소 빈도는 관찰 근거로만 사용했다. 결과와 A8 발표용 figure는 [FAILURE_ANALYSIS.md](FAILURE_ANALYSIS.md)와 [failure_analysis_30_seed](../results/failure_analysis_30_seed/)에 저장했다. 새 BO 실행, 패키지 설치, 원본·기존 결과 변경은 하지 않았다.

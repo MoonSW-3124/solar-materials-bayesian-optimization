@@ -196,3 +196,17 @@ Holm correction을 적용한 18개 pairwise test에서 Random Search 대비 세 
 - 기존 결과 수정·삭제: 없음
 
 상세 결과는 [MATERIALS_ANALYSIS.md](MATERIALS_ANALYSIS.md)와 [results/materials_analysis_30_seed/](../results/materials_analysis_30_seed/)에 기록했다. 독성, 안정성, 흡수계수, direct/indirect band gap, carrier mobility, 원소 희소성 등은 현재 dataset에 없어 외부 문헌 또는 별도 검증이 필요한 항목으로 표시했다.
+
+## Experiment 7 — A8 failure and stagnation analysis
+
+- 구분: Post-hoc failure analysis; 신규 BO 실험 아님
+- 실행일: 2026-12-12 (환경 기준)
+- 입력: 기존 4개 알고리즘의 30-seed × 150-query CSV 로그
+- 새 BO/Random Search 실행: 없음
+- 분석 시간: 약 2초
+- 정체 정의: best-so-far가 개선되지 않는 연속 query; query 1 초기화 행은 stall로 세지 않음
+- 주요 사례: seed 2에서 EI는 q120에 exact target을 찾았지만 적합 소재 2개, Random Search는 target 미도달이나 적합 소재 12개; seed 6에서 EI는 q50–q150 동안 best objective가 정체되고 target 미도달
+- BO의 최종 objective 열세 seed: 8, 9, 25 (EI/PI/UCB 공통)
+- GP predictive mean/std 전체 배열은 기존 로그에 없어 원인을 확정하지 않았으며, 선택 acquisition score와 조성 원소 빈도는 보조적 관찰 근거로만 사용
+
+상세 분석과 발표용 figure는 [FAILURE_ANALYSIS.md](FAILURE_ANALYSIS.md)와 [results/failure_analysis_30_seed/](../results/failure_analysis_30_seed/)에 저장했다. 기존 결과를 덮어쓰지 않았고 commit/push도 수행하지 않았다.

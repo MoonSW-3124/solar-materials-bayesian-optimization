@@ -29,6 +29,9 @@ htmlcov/
 # Local notebooks/checkpoints
 .ipynb_checkpoints/
 
+# Reproducibility verification checkouts
+repro_validation-*/
+
 # Dataset files are excluded until redistribution permissions are confirmed.
 # Keep provenance and download instructions under version control.
 data/raw/*

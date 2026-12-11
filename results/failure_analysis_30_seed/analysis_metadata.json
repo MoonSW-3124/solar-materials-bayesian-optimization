@@ -1,0 +1,16 @@
+{
+  "source_only_existing_logs": true,
+  "new_experiments_run": false,
+  "target_definition": "abs(gap - 1.4) <= 1e-12",
+  "suitable_definition": "1.1 <= gap <= 1.7 inclusive",
+  "stagnation_definition": "consecutive queries with no positive best-so-far improvement; query 1 is initialization and is not counted as a stall",
+  "gp_mean_and_std_available_in_logs": false,
+  "acquisition_value_available_for": [
+    "EI",
+    "PI",
+    "UCB"
+  ],
+  "analysis_scope": "30 seeds x 4 algorithms x 150 queries",
+  "representative_seed_2": "Random Search has 12 suitable discoveries versus EI's 2; EI reaches exact target at query 120 while Random Search does not",
+  "representative_seed_6": "EI does not reach target and has a longest plateau from query 50 through 150"
+}
