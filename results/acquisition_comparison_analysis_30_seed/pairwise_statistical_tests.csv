@@ -1,0 +1,19 @@
+comparison,left_method,right_method,metric,n_pairs,difference_definition,paired_difference_mean,bootstrap_ci_lower_95,bootstrap_ci_upper_95,wilcoxon_statistic,raw_p_value,rank_biserial_effect_size,nonzero_pairs,test_type,left_only_successes,right_only_successes,matched_pairs_odds_ratio,holm_adjusted_p_value,significant_at_0_05_after_holm
+EI vs PI,EI,PI,Final best objective,30,EI - PI,0.0003333333333333333,0.0,0.001,0.0,0.31731050786291415,1.0,1,Wilcoxon signed-rank,,,,1.0,False
+EI vs PI,EI,PI,Suitable materials discovered,30,EI - PI,-1.1333333333333333,-2.6,0.5,96.5,0.04370853897217577,-0.45014245014245013,26,Wilcoxon signed-rank,,,,0.5245024676661092,False
+EI vs PI,EI,PI,Exact 1.4 eV attainment,30,EI - PI,0.033333333333333326,,,,1.0,,1,Exact McNemar,1.0,0.0,inf,1.0,False
+EI vs UCB,EI,UCB,Final best objective,30,EI - UCB,0.0003333333333333333,0.0,0.001,0.0,0.31731050786291415,1.0,1,Wilcoxon signed-rank,,,,1.0,False
+EI vs UCB,EI,UCB,Suitable materials discovered,30,EI - UCB,-0.4666666666666667,-1.2,0.26666666666666666,113.0,0.28509966760014094,-0.24666666666666667,24,Wilcoxon signed-rank,,,,1.0,False
+EI vs UCB,EI,UCB,Exact 1.4 eV attainment,30,EI - UCB,0.0,,,,1.0,,0,Exact McNemar,0.0,0.0,,1.0,False
+EI vs Random Search,EI,Random Search,Final best objective,30,EI - Random Search,0.015333333333333306,0.007333333333333332,0.02433333333333328,9.0,0.0013285509299951709,0.8823529411764706,17,Wilcoxon signed-rank,,,,0.019928263949927562,True
+EI vs Random Search,EI,Random Search,Suitable materials discovered,30,EI - Random Search,33.8,30.033333333333335,36.8,1.0,1.9042012308985503e-06,0.9956989247311828,30,Wilcoxon signed-rank,,,,3.416866795216303e-05,True
+EI vs Random Search,EI,Random Search,Exact 1.4 eV attainment,30,EI - Random Search,0.2666666666666666,,,,0.057373046875,,14,Exact McNemar,11.0,3.0,3.6666666666666665,0.631103515625,False
+PI vs UCB,PI,UCB,Final best objective,30,PI - UCB,0.0,-0.001,0.001,1.5,1.0,0.0,2,Wilcoxon signed-rank,,,,1.0,False
+PI vs UCB,PI,UCB,Suitable materials discovered,30,PI - UCB,0.6666666666666666,-0.8,2.033333333333333,86.5,0.1919508529453432,0.31620553359683795,22,Wilcoxon signed-rank,,,,1.0,False
+PI vs UCB,PI,UCB,Exact 1.4 eV attainment,30,PI - UCB,-0.033333333333333326,,,,1.0,,1,Exact McNemar,0.0,1.0,0.0,1.0,False
+PI vs Random Search,PI,Random Search,Final best objective,30,PI - Random Search,0.014999999999999973,0.006999999999999987,0.024333333333333262,7.5,0.001689791286351015,0.8897058823529411,16,Wilcoxon signed-rank,,,,0.021967286722563192,True
+PI vs Random Search,PI,Random Search,Suitable materials discovered,30,PI - Random Search,34.93333333333333,31.0,38.03333333333333,1.0,1.8982593306757239e-06,0.9956989247311828,30,Wilcoxon signed-rank,,,,3.416866795216303e-05,True
+PI vs Random Search,PI,Random Search,Exact 1.4 eV attainment,30,PI - Random Search,0.23333333333333328,,,,0.09228515625,,13,Exact McNemar,10.0,3.0,3.3333333333333335,0.83056640625,False
+UCB vs Random Search,UCB,Random Search,Final best objective,30,UCB - Random Search,0.014999999999999973,0.006999999999999993,0.02399999999999994,9.0,0.0013285509299951709,0.8823529411764706,17,Wilcoxon signed-rank,,,,0.019928263949927562,True
+UCB vs Random Search,UCB,Random Search,Suitable materials discovered,30,UCB - Random Search,34.266666666666666,30.3,37.1,1.0,1.900634232950599e-06,0.9956989247311828,30,Wilcoxon signed-rank,,,,3.416866795216303e-05,True
+UCB vs Random Search,UCB,Random Search,Exact 1.4 eV attainment,30,UCB - Random Search,0.2666666666666666,,,,0.057373046875,,14,Exact McNemar,11.0,3.0,3.6666666666666665,0.631103515625,False

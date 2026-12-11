@@ -1,0 +1,3 @@
+metric,metric_column,n_pairs,bo_mean,random_search_mean,paired_difference_mean_bo_minus_random,bootstrap_ci_lower_95,bootstrap_ci_upper_95,bootstrap_replicates,bootstrap_seed,wilcoxon_statistic,wilcoxon_p_value_two_sided,rank_biserial_effect_size,nonzero_pairs_used_by_wilcoxon,wilcoxon_w_plus,wilcoxon_w_minus
+Final best objective,final_best_objective,30,-0.003,-0.018333333333333306,0.015333333333333306,0.007333333333333326,0.023999999999999976,10000,20261211,9.0,0.0013285509299951709,0.8823529411764706,17,144.0,9.0
+Suitable materials discovered,suitable_count,30,46.0,12.2,33.8,29.866666666666667,36.766666666666666,10000,20261211,1.0,1.9042012308985503e-06,0.9956989247311828,30,464.0,1.0

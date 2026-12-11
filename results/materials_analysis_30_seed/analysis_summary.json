@@ -1,0 +1,33 @@
+{
+  "analysis_time_seconds": 1.202517718999843,
+  "new_experiment_runs": false,
+  "existing_results_modified": false,
+  "log_rows": 18000,
+  "unique_discovered_materials_all_algorithms": 3333,
+  "exact_1_4_eV_unique_materials": 19,
+  "suitable_unique_materials_all_algorithms": 326,
+  "dataset": {
+    "candidate_count": 4604,
+    "columns": [
+      "candidate_id",
+      "composition",
+      "gap expt"
+    ],
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "band_gap_zero_count": 2450,
+    "band_gap_suitable_count": 361,
+    "band_gap_suitable_fraction": 0.07841007819287577,
+    "band_gap_statistics_eV": {
+      "count": 4604.0,
+      "mean": 0.9759513466550827,
+      "std": 1.4450343278963889,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.8125,
+      "max": 11.7
+    }
+  },
+  "classification_is_multi_label_for_motifs": true
+}

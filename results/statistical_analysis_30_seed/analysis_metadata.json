@@ -1,0 +1,20 @@
+{
+  "source": "results/full_seed_0_29",
+  "n_pairs": 30,
+  "paired_seed_alignment": true,
+  "query_points": [
+    10,
+    25,
+    50,
+    75,
+    100,
+    125,
+    150
+  ],
+  "unreached_sentinel": 151,
+  "bootstrap_replicates": 10000,
+  "analysis_time_seconds": 0.615483180999945,
+  "existing_experiment_files_modified": false,
+  "additional_experiment_runs": false,
+  "additional_packages_installed": false
+}

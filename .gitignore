@@ -1,0 +1,36 @@
+# Local Python environments and package tooling
+.venv/
+.uv/
+.uv-python/
+
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+
+# Python caches and generated files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Test, coverage, and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local notebooks/checkpoints
+.ipynb_checkpoints/
+
+# Dataset files are excluded until redistribution permissions are confirmed.
+# Keep provenance and download instructions under version control.
+data/raw/*
+!data/raw/README.md
+data/processed/*

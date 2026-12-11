@@ -1,0 +1,20 @@
+candidate_id,chemical_formula,experimental_band_gap_eV,EI_discovery_count,EI_first_query,PI_discovery_count,PI_first_query,UCB_discovery_count,UCB_first_query,Random Search_discovery_count,Random Search_first_query,discovery_count_all_algorithms,unique_algorithm_count
+matbench_expt_gap_0015,Ag5IO6,1.4,0,,0,,0,,2,41,2,1
+matbench_expt_gap_0024,AgAsSe2,1.4,5,22,5,83,6,21,0,,16,3
+matbench_expt_gap_0027,AgBi(PSe3)2,1.4,9,60,8,61,9,61,0,,26,3
+matbench_expt_gap_0721,CdSb2Se3Br2,1.4,5,24,5,24,5,24,1,62,16,4
+matbench_expt_gap_0896,CrO3,1.4,1,120,1,125,1,117,0,,3,3
+matbench_expt_gap_1750,In0.01Ga0.99As1,1.4,3,12,2,13,3,12,1,51,9,4
+matbench_expt_gap_1773,In0.8Ga0.2As0.2P0.8,1.4,4,5,4,5,1,5,3,5,12,4
+matbench_expt_gap_1963,K4Al4Si19,1.4,1,10,1,10,1,10,2,10,5,4
+matbench_expt_gap_1979,K9Bi13S24,1.4,1,12,1,12,1,12,1,128,4,4
+matbench_expt_gap_2057,KTeP2,1.4,0,,0,,0,,1,42,1,1
+matbench_expt_gap_2905,NbSe2,1.4,1,62,1,62,2,54,1,89,5,4
+matbench_expt_gap_3038,POsSe,1.4,0,,0,,0,,1,144,1,1
+matbench_expt_gap_3041,PRuS,1.4,4,43,3,43,4,42,1,85,12,4
+matbench_expt_gap_3195,Rb2TeI6,1.4,0,,0,,0,,1,34,1,1
+matbench_expt_gap_4007,Tl2Cu2SnS4,1.4,9,56,8,57,9,56,0,,26,3
+matbench_expt_gap_4064,TlN,1.4,0,,0,,0,,1,87,1,1
+matbench_expt_gap_4456,Zn0.75Hg0.25Se1,1.4,1,118,0,,1,112,0,,2,2
+matbench_expt_gap_4462,Zn0.8Hg0.2Se1,1.4,1,119,0,,0,,0,,1,1
+matbench_expt_gap_4463,Zn0.8Hg0.2Te1,1.4,0,,0,,0,,2,49,2,1

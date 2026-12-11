@@ -1,0 +1,11 @@
+candidate_id,chemical_formula,experimental_band_gap_eV,all_algorithm_discovery_count
+matbench_expt_gap_3249,RbCd4Ga5Te12,1.64,51
+matbench_expt_gap_0306,Ba4Ga5CuSe12,1.45,54
+matbench_expt_gap_0995,CsCd4Ga5Te12,1.67,54
+matbench_expt_gap_1909,K2In3AgSe6,1.64,65
+matbench_expt_gap_1910,K2In3CuSe6,1.68,66
+matbench_expt_gap_0962,Cs3Nb2AsSe11,1.35,67
+matbench_expt_gap_1952,K3Nb2AsSe11,1.53,68
+matbench_expt_gap_3166,Rb2BaNb2Se11,1.53,69
+matbench_expt_gap_3211,Rb3Nb2AsSe11,1.5,70
+matbench_expt_gap_0285,Ba3Nb2Se9,1.3,71

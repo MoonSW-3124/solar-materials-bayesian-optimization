@@ -1,0 +1,60 @@
+{
+  "mode": "smoke",
+  "functions": [
+    "PI",
+    "UCB"
+  ],
+  "seeds": [
+    0
+  ],
+  "initial_samples": 10,
+  "query_budget": 20,
+  "data_checks": {
+    "candidate_count": 4604,
+    "feature_count": 132,
+    "scaling": "StandardScaler fit on feature matrix only",
+    "target_used_in_scaling": false,
+    "target_used_in_feature_columns": false
+  },
+  "formula_checks": {
+    "pi_positive_sigma_matches_normal_cdf": true,
+    "pi_zero_sigma_is_zero": true,
+    "ucb_formula_matches_mu_plus_kappa_sigma": true
+  },
+  "runs": [
+    {
+      "function": "PI",
+      "seed": 0,
+      "elapsed_seconds": 0.08276924900019367,
+      "result_path": "results/acquisition_comparison_smoke/pi_seed_0.csv",
+      "final_best_objective": -0.24,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 0,
+      "elapsed_seconds": 0.07405147400004353,
+      "result_path": "results/acquisition_comparison_smoke/ucb_seed_0.csv",
+      "final_best_objective": -0.24,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    }
+  ]
+}

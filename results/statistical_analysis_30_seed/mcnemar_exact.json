@@ -1,0 +1,9 @@
+{
+  "bo_success_and_rs_failure": 11,
+  "bo_failure_and_rs_success": 3,
+  "discordant_pairs": 14,
+  "exact_two_sided_p_value": 0.057373046875,
+  "matched_pairs_odds_ratio_bo_over_rs": 3.6666666666666665,
+  "n_pairs": 30,
+  "target_definition": "exactly abs(gap - 1.4) <= 1e-12"
+}

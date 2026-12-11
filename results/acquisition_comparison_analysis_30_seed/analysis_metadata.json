@@ -1,0 +1,31 @@
+{
+  "source_existing_results": "results/full_seed_0_29",
+  "source_new_results": "results/acquisition_comparison_30_seed",
+  "methods": [
+    "EI",
+    "PI",
+    "UCB",
+    "Random Search"
+  ],
+  "seed_count": 30,
+  "query_budget": 150,
+  "initial_samples": 10,
+  "query_points": [
+    10,
+    25,
+    50,
+    75,
+    100,
+    125,
+    150
+  ],
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261211,
+  "pairwise_test_count": 18,
+  "holm_correction": "Holm step-down correction across all pairwise metric tests",
+  "validation_failure_count": 0,
+  "validation_failures": [],
+  "analysis_time_seconds": 1.258332299000358,
+  "additional_experiment_runs": false,
+  "existing_results_modified": false
+}

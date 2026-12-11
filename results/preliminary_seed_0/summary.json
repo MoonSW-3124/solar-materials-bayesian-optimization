@@ -1,0 +1,57 @@
+{
+  "mode": "full",
+  "initial_samples": 10,
+  "query_budget": 150,
+  "seeds": [
+    0
+  ],
+  "data_checks": {
+    "candidate_count": 4604,
+    "feature_count": 132,
+    "scaling": "StandardScaler fit on feature matrix only",
+    "target_used_in_scaling": false,
+    "target_used_in_feature_columns": false
+  },
+  "runs": [
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 0,
+      "elapsed_seconds": 4.795835896000426,
+      "result_path": "results/preliminary_seed_0/bayesian_optimization_seed_0.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 0,
+      "elapsed_seconds": 0.00028913100004501757,
+      "result_path": "results/preliminary_seed_0/random_search_seed_0.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    }
+  ]
+}

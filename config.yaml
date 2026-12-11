@@ -1,0 +1,46 @@
+experiment:
+  dataset: matbench_expt_gap
+  target_band_gap_ev: 1.4
+  objective: "-abs(band_gap_eV - target_band_gap_ev)"
+  initial_samples: 10
+  query_budget: 150
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
+  feature_scaling: standard
+  surrogate: GaussianProcessRegressor
+  kernel:
+    name: Matern
+    nu: 2.5
+    length_scale: 1.0
+  gp:
+    alpha: 1.0e-6
+    normalize_y: true
+    optimize_kernel: false
+  acquisition:
+    name: ExpectedImprovement
+    xi: 0.0
+
+test:
+  seeds: [0]
+  initial_samples: 10
+  query_budget: 20
+
+acquisition_comparison:
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
+  initial_samples: 10
+  query_budget: 150
+  smoke_test:
+    seeds: [0]
+    initial_samples: 10
+    query_budget: 20
+  functions:
+    EI:
+      name: Expected Improvement
+      xi: 0.0
+      source: existing experiment configuration
+    PI:
+      name: Probability of Improvement
+      xi: 0.0
+      source: matched to existing EI xi
+    UCB:
+      name: Upper Confidence Bound
+      kappa: 2.0

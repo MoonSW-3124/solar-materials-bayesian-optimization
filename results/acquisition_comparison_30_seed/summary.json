@@ -1,0 +1,1075 @@
+{
+  "mode": "full",
+  "functions": [
+    "PI",
+    "UCB"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "initial_samples": 10,
+  "query_budget": 150,
+  "data_checks": {
+    "candidate_count": 4604,
+    "feature_count": 132,
+    "scaling": "StandardScaler fit on feature matrix only",
+    "target_used_in_scaling": false,
+    "target_used_in_feature_columns": false
+  },
+  "formula_checks": {
+    "pi_positive_sigma_matches_normal_cdf": true,
+    "pi_zero_sigma_is_zero": true,
+    "ucb_formula_matches_mu_plus_kappa_sigma": true
+  },
+  "runs": [
+    {
+      "function": "PI",
+      "seed": 0,
+      "elapsed_seconds": 4.309105661000103,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_0.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 1,
+      "elapsed_seconds": 5.1707798729994465,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_1.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 2,
+      "elapsed_seconds": 5.245863232000374,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_2.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 3,
+      "elapsed_seconds": 4.890104441999938,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_3.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 4,
+      "elapsed_seconds": 4.932082897000328,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_4.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 5,
+      "elapsed_seconds": 4.3848136549995615,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_5.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 6,
+      "elapsed_seconds": 3.7459994659993754,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_6.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 7,
+      "elapsed_seconds": 4.468548180000653,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_7.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 8,
+      "elapsed_seconds": 3.9542705789999673,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_8.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 9,
+      "elapsed_seconds": 4.852049639000143,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_9.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 10,
+      "elapsed_seconds": 5.01840382499995,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_10.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 11,
+      "elapsed_seconds": 5.3133023850004975,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_11.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 12,
+      "elapsed_seconds": 5.673862956999983,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_12.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 13,
+      "elapsed_seconds": 4.705206174000523,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_13.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 14,
+      "elapsed_seconds": 4.355413330999909,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_14.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 15,
+      "elapsed_seconds": 5.052633182000136,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_15.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 16,
+      "elapsed_seconds": 4.7693509879991325,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_16.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 17,
+      "elapsed_seconds": 4.637218828999721,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_17.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 18,
+      "elapsed_seconds": 4.8214719429997785,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_18.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 19,
+      "elapsed_seconds": 5.803894659999969,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_19.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 20,
+      "elapsed_seconds": 4.942263676000039,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_20.csv",
+      "final_best_objective": -0.020000000000000018,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 21,
+      "elapsed_seconds": 4.8215398709999135,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_21.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 22,
+      "elapsed_seconds": 6.09212223600025,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_22.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 23,
+      "elapsed_seconds": 4.228020738999476,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_23.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 24,
+      "elapsed_seconds": 5.100321328000064,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_24.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 25,
+      "elapsed_seconds": 5.037423626000418,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_25.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 26,
+      "elapsed_seconds": 4.744949572000223,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_26.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 27,
+      "elapsed_seconds": 3.897618375000093,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_27.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 28,
+      "elapsed_seconds": 4.385482075999789,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_28.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "PI",
+      "seed": 29,
+      "elapsed_seconds": 4.368753670000842,
+      "result_path": "results/acquisition_comparison_30_seed/pi_seed_29.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 0,
+      "elapsed_seconds": 4.291201512999578,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_0.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 1,
+      "elapsed_seconds": 4.3325482959999135,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_1.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 2,
+      "elapsed_seconds": 4.808262952999939,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_2.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 3,
+      "elapsed_seconds": 4.360891360999631,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_3.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 4,
+      "elapsed_seconds": 5.080301080000027,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_4.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 5,
+      "elapsed_seconds": 4.436480152000513,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_5.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 6,
+      "elapsed_seconds": 4.113180055000157,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_6.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 7,
+      "elapsed_seconds": 4.292827274999581,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_7.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 8,
+      "elapsed_seconds": 4.384602168999663,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_8.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 9,
+      "elapsed_seconds": 6.001360260000183,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_9.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 10,
+      "elapsed_seconds": 4.201897944999473,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_10.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 11,
+      "elapsed_seconds": 3.9846207270002196,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_11.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 12,
+      "elapsed_seconds": 4.274014222000005,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_12.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 13,
+      "elapsed_seconds": 5.2775345600002765,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_13.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 14,
+      "elapsed_seconds": 5.5897256779999225,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_14.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 15,
+      "elapsed_seconds": 4.06363103700005,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_15.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 16,
+      "elapsed_seconds": 5.025921719999133,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_16.csv",
+      "final_best_objective": -0.020000000000000018,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 17,
+      "elapsed_seconds": 4.527794502000688,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_17.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 18,
+      "elapsed_seconds": 4.5776644919997125,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_18.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 19,
+      "elapsed_seconds": 5.129287445000045,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_19.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 20,
+      "elapsed_seconds": 4.753451948000475,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_20.csv",
+      "final_best_objective": -0.020000000000000018,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 21,
+      "elapsed_seconds": 5.463159193000138,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_21.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 22,
+      "elapsed_seconds": 5.658581122000214,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_22.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 23,
+      "elapsed_seconds": 4.6232561220003845,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_23.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 24,
+      "elapsed_seconds": 4.762084042999959,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_24.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 25,
+      "elapsed_seconds": 4.4729349949993775,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_25.csv",
+      "final_best_objective": -0.010000000000000009,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 26,
+      "elapsed_seconds": 5.533790120000049,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_26.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 27,
+      "elapsed_seconds": 4.2090879170000335,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_27.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 28,
+      "elapsed_seconds": 5.006142880999505,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_28.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    },
+    {
+      "function": "UCB",
+      "seed": 29,
+      "elapsed_seconds": 4.632478272000299,
+      "result_path": "results/acquisition_comparison_30_seed/ucb_seed_29.csv",
+      "final_best_objective": -0.0,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "same_initial_samples": true,
+        "budget_not_exceeded": true,
+        "all_candidates_exist": true,
+        "best_so_far_monotonic": true,
+        "finite_objectives": true
+      }
+    }
+  ]
+}

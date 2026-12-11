@@ -1,0 +1,1246 @@
+{
+  "mode": "full",
+  "initial_samples": 10,
+  "query_budget": 150,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "data_checks": {
+    "candidate_count": 4604,
+    "feature_count": 132,
+    "scaling": "StandardScaler fit on feature matrix only",
+    "target_used_in_scaling": false,
+    "target_used_in_feature_columns": false
+  },
+  "runs": [
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 0,
+      "elapsed_seconds": 4.808564553999986,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_0.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 0,
+      "elapsed_seconds": 0.00019933200019295327,
+      "result_path": "results/full_seed_0_29/random_search_seed_0.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 1,
+      "elapsed_seconds": 4.223307877000025,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_1.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 1,
+      "elapsed_seconds": 0.00023199999986900366,
+      "result_path": "results/full_seed_0_29/random_search_seed_1.csv",
+      "best_objective": -0.050000000000000044,
+      "best_band_gap_eV": 1.45,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 2,
+      "elapsed_seconds": 4.329144621000069,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_2.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 2,
+      "elapsed_seconds": 0.00023389900024994859,
+      "result_path": "results/full_seed_0_29/random_search_seed_2.csv",
+      "best_objective": -0.020000000000000018,
+      "best_band_gap_eV": 1.42,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 3,
+      "elapsed_seconds": 5.23683723799968,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_3.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 3,
+      "elapsed_seconds": 0.000186436000149115,
+      "result_path": "results/full_seed_0_29/random_search_seed_3.csv",
+      "best_objective": -0.020000000000000018,
+      "best_band_gap_eV": 1.38,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 4,
+      "elapsed_seconds": 5.211656867999864,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_4.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 4,
+      "elapsed_seconds": 0.00017273200001000077,
+      "result_path": "results/full_seed_0_29/random_search_seed_4.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 5,
+      "elapsed_seconds": 5.068184943999768,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_5.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 5,
+      "elapsed_seconds": 0.00018892900015998748,
+      "result_path": "results/full_seed_0_29/random_search_seed_5.csv",
+      "best_objective": -0.010000000000000009,
+      "best_band_gap_eV": 1.39,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 6,
+      "elapsed_seconds": 5.331292034999933,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_6.csv",
+      "best_objective": -0.010000000000000009,
+      "best_band_gap_eV": 1.41,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 6,
+      "elapsed_seconds": 0.00045976799992786255,
+      "result_path": "results/full_seed_0_29/random_search_seed_6.csv",
+      "best_objective": -0.010000000000000009,
+      "best_band_gap_eV": 1.39,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 7,
+      "elapsed_seconds": 4.525365173999944,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_7.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 7,
+      "elapsed_seconds": 0.0002382000002398854,
+      "result_path": "results/full_seed_0_29/random_search_seed_7.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 8,
+      "elapsed_seconds": 5.100628028999836,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_8.csv",
+      "best_objective": -0.010000000000000009,
+      "best_band_gap_eV": 1.41,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 8,
+      "elapsed_seconds": 0.00019930600001316634,
+      "result_path": "results/full_seed_0_29/random_search_seed_8.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 9,
+      "elapsed_seconds": 4.728129229999922,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_9.csv",
+      "best_objective": -0.010000000000000009,
+      "best_band_gap_eV": 1.41,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 9,
+      "elapsed_seconds": 0.00019296399977974943,
+      "result_path": "results/full_seed_0_29/random_search_seed_9.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 10,
+      "elapsed_seconds": 3.8474673339997025,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_10.csv",
+      "best_objective": -0.010000000000000009,
+      "best_band_gap_eV": 1.41,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 10,
+      "elapsed_seconds": 0.00017873199976747856,
+      "result_path": "results/full_seed_0_29/random_search_seed_10.csv",
+      "best_objective": -0.040000000000000036,
+      "best_band_gap_eV": 1.44,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 11,
+      "elapsed_seconds": 4.4427804859997195,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_11.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 11,
+      "elapsed_seconds": 0.0001814659999581636,
+      "result_path": "results/full_seed_0_29/random_search_seed_11.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 12,
+      "elapsed_seconds": 5.356923099999676,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_12.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 12,
+      "elapsed_seconds": 0.00018807499964168528,
+      "result_path": "results/full_seed_0_29/random_search_seed_12.csv",
+      "best_objective": -0.06999999999999984,
+      "best_band_gap_eV": 1.33,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 13,
+      "elapsed_seconds": 4.623716047000016,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_13.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 13,
+      "elapsed_seconds": 0.0003235090002817742,
+      "result_path": "results/full_seed_0_29/random_search_seed_13.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 14,
+      "elapsed_seconds": 4.752485813000021,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_14.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 14,
+      "elapsed_seconds": 0.00022477799984699232,
+      "result_path": "results/full_seed_0_29/random_search_seed_14.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 15,
+      "elapsed_seconds": 5.1337442369999735,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_15.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 15,
+      "elapsed_seconds": 0.00025624199997764663,
+      "result_path": "results/full_seed_0_29/random_search_seed_15.csv",
+      "best_objective": -0.06999999999999984,
+      "best_band_gap_eV": 1.33,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 16,
+      "elapsed_seconds": 4.527011452999886,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_16.csv",
+      "best_objective": -0.010000000000000009,
+      "best_band_gap_eV": 1.41,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 16,
+      "elapsed_seconds": 0.00021905199992033886,
+      "result_path": "results/full_seed_0_29/random_search_seed_16.csv",
+      "best_objective": -0.050000000000000044,
+      "best_band_gap_eV": 1.45,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 17,
+      "elapsed_seconds": 4.0424752380004065,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_17.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 17,
+      "elapsed_seconds": 0.0002505639999981213,
+      "result_path": "results/full_seed_0_29/random_search_seed_17.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 18,
+      "elapsed_seconds": 3.8398046330003126,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_18.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 18,
+      "elapsed_seconds": 0.0002199189998464135,
+      "result_path": "results/full_seed_0_29/random_search_seed_18.csv",
+      "best_objective": -0.010000000000000009,
+      "best_band_gap_eV": 1.39,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 19,
+      "elapsed_seconds": 3.7730590649998703,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_19.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 19,
+      "elapsed_seconds": 0.00019626099992819945,
+      "result_path": "results/full_seed_0_29/random_search_seed_19.csv",
+      "best_objective": -0.020000000000000018,
+      "best_band_gap_eV": 1.38,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 20,
+      "elapsed_seconds": 3.9411866499999633,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_20.csv",
+      "best_objective": -0.020000000000000018,
+      "best_band_gap_eV": 1.42,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 20,
+      "elapsed_seconds": 0.0003559589999895252,
+      "result_path": "results/full_seed_0_29/random_search_seed_20.csv",
+      "best_objective": -0.04999999999999982,
+      "best_band_gap_eV": 1.35,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 21,
+      "elapsed_seconds": 4.413124395000068,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_21.csv",
+      "best_objective": -0.010000000000000009,
+      "best_band_gap_eV": 1.41,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 21,
+      "elapsed_seconds": 0.00023714300004940014,
+      "result_path": "results/full_seed_0_29/random_search_seed_21.csv",
+      "best_objective": -0.010000000000000009,
+      "best_band_gap_eV": 1.39,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 22,
+      "elapsed_seconds": 4.4291846589999295,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_22.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 22,
+      "elapsed_seconds": 0.0002812940001604147,
+      "result_path": "results/full_seed_0_29/random_search_seed_22.csv",
+      "best_objective": -0.07000000000000006,
+      "best_band_gap_eV": 1.47,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 23,
+      "elapsed_seconds": 4.65736158899972,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_23.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 23,
+      "elapsed_seconds": 0.0002302490001966362,
+      "result_path": "results/full_seed_0_29/random_search_seed_23.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 24,
+      "elapsed_seconds": 5.932797808000032,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_24.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 24,
+      "elapsed_seconds": 0.00017964500011657947,
+      "result_path": "results/full_seed_0_29/random_search_seed_24.csv",
+      "best_objective": -0.020000000000000018,
+      "best_band_gap_eV": 1.38,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 25,
+      "elapsed_seconds": 6.071181221999723,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_25.csv",
+      "best_objective": -0.010000000000000009,
+      "best_band_gap_eV": 1.41,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 25,
+      "elapsed_seconds": 0.0002497979999134259,
+      "result_path": "results/full_seed_0_29/random_search_seed_25.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 26,
+      "elapsed_seconds": 5.81071354200003,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_26.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 26,
+      "elapsed_seconds": 0.00018336699986321037,
+      "result_path": "results/full_seed_0_29/random_search_seed_26.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 27,
+      "elapsed_seconds": 5.662946371000089,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_27.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 27,
+      "elapsed_seconds": 0.00025856899992504623,
+      "result_path": "results/full_seed_0_29/random_search_seed_27.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 28,
+      "elapsed_seconds": 5.027831718000016,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_28.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 28,
+      "elapsed_seconds": 0.004271404000064649,
+      "result_path": "results/full_seed_0_29/random_search_seed_28.csv",
+      "best_objective": -0.029999999999999805,
+      "best_band_gap_eV": 1.37,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    },
+    {
+      "strategy": "bayesian_optimization",
+      "seed": 29,
+      "elapsed_seconds": 4.683525474999897,
+      "result_path": "results/full_seed_0_29/bayesian_optimization_seed_29.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "bayesian_optimization"
+      }
+    },
+    {
+      "strategy": "random_search",
+      "seed": 29,
+      "elapsed_seconds": 0.00018639500012795907,
+      "result_path": "results/full_seed_0_29/random_search_seed_29.csv",
+      "best_objective": -0.0,
+      "best_band_gap_eV": 1.4,
+      "validation": {
+        "row_count_equals_budget": true,
+        "query_numbers_contiguous": true,
+        "candidate_ids_unique": true,
+        "no_duplicate_queries": true,
+        "budget_not_exceeded": true,
+        "same_initial_samples_expected": true,
+        "all_candidates_exist": true,
+        "finite_objectives": true,
+        "best_so_far_monotonic": true,
+        "strategy": "random_search"
+      }
+    }
+  ]
+}

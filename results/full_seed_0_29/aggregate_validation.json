@@ -1,0 +1,15 @@
+{
+  "seed_count": 30,
+  "strategies": [
+    "bayesian_optimization",
+    "random_search"
+  ],
+  "query_budget": 150,
+  "initial_samples": 10,
+  "feature_count": 132,
+  "candidate_count": 4604,
+  "target_column_in_features": false,
+  "validation_failure_count": 0,
+  "validation_failures": [],
+  "all_validations_passed": true
+}
